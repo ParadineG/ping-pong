@@ -92,7 +92,7 @@ while game:
             window.blit(lose2, (150, 200))
             game_over = True
 
-
+        # Draw everything
         left_paddle.reset()
         right_paddle.reset()
         ball.reset()
